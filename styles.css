@@ -1,0 +1,150 @@
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center; /* centers horizontally */
+    background-color: rgb(247, 154, 32);
+}
+
+.container  {
+    
+    width:600px;
+    height: 400px;
+    background-color:rgb(251, 219, 164);
+    padding: 40px;
+    margin:100px;
+    text-align: center;
+    
+}
+#taskinput {
+    width: 80%;
+    height: 15px;
+    padding: 10px;
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-bottom: 19px;
+}
+#atb {
+    width: 15%;
+    height: 35px;
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(236, 135, 4);
+    color: white;
+    cursor: pointer;
+}
+.taskItem {
+    background-color: rgb(247, 148, 18);
+    margin-top: 20px;
+    width: 565px;
+    padding: 10px;
+    text-align: left;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+
+.input-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:99%;
+}
+#taskList {
+    margin: 0;
+    margin-left:6px;
+    padding: 0;
+    list-style: none;
+}
+
+
+.taskItem {
+    background-color: #f88716;
+    color: white;
+    margin-top: 15px;
+    width: 555px;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+/* Left icon column */
+.taskCheck {
+    width: 30px;              /* fixed space for check icon */
+    display: flex;
+    justify-content: center;  /* center horizontally */
+    align-items: center;
+}
+
+/* Middle text */
+.taskText {
+    flex: 1;                  /* take all available space */
+    margin: 0 10px;
+    text-align: left;
+    text-transform: capitalize;
+}
+
+/* Right icons */
+.taskIcons {
+    display: flex;
+    gap: 12px;                /* spacing between icons */
+    min-width: 60px;
+    justify-content: flex-end;
+}
+
+
+/* Completed task style */
+.taskText.completed {
+    text-decoration: line-through;
+    color: lightgrey;
+}
+
+/* Inline edit input */
+.editInput {
+    flex: 1;
+    font-size: 18px;
+    padding: 5px 8px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+
+
+/*renponsive design for smaller screens */
+@media (max-width: 400px) {
+    .container {
+        width: 90%;
+        padding: 20px;
+        margin: 20px;
+        
+    }
+
+    #taskinput {
+        width: 70%;
+        font-size: 14px;
+    }
+
+    #atb {
+        width: 25%;
+        font-size: 14px;
+    }
+
+    .taskItem {
+        width: 100%;
+        font-size: 16px;
+    }
+}
+
+
+
+
+
+
